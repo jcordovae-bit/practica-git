@@ -7,6 +7,7 @@ public class Main {
         estudiante.nombre = "Jakeline";
         estudiante.apellido = "Cordova";
         estudiante.cedula = 1234567890;
+        estudiante.carrera = "Tecnologias de la Informacion";
 
         estudiante.mostrarInformacion();
     }
